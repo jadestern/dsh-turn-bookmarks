@@ -18,7 +18,7 @@ async function loadBundle() {
   }
   // A fresh query keeps each import a new module evaluation.
   await import(`./client.js?load=${++loads}`)
-  assert.equal(registration.id, '@local/dsh-turn-bookmarks')
+  assert.equal(registration.id, 'dsh-turn-bookmarks')
   const hooks = {
     createElement: (type, props, ...children) => ({ type, props: props ?? {}, children }),
     Fragment: 'Fragment',

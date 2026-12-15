@@ -1,4 +1,4 @@
 - insert:
     - id: turn-bookmarks
-      name: '@local/dsh-turn-bookmarks'
+      name: 'dsh-turn-bookmarks'
       config: {}

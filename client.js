@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-turn-bookmarks',
+  id: 'dsh-turn-bookmarks',
   factory(require) {
     const { createElement: h, Fragment, useCallback, useEffect, useId, useLayoutEffect, useRef, useState, useSyncExternalStore } = require('react')
     const ns = 'local-turn-bookmarks'
